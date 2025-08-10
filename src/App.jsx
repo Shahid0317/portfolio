@@ -12,7 +12,7 @@ export default function App(){
     <div className="container">
       <header className="hero">
         <div>
-          <h1>Priyanka Biradar</h1>
+          <h1>Shahid Zaheer SuhailJafar Mulla</h1>
           <p>Frontend Engineer • React Developer • Problem Solver</p>
         </div>
         <nav className="nav">
